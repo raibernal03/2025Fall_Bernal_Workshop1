@@ -161,5 +161,7 @@ public class Calculator1 {
         System.out.printf("Total Interest Accumulated--> $%.2f\n", totalInterest);
         System.out.printf("Actual Total--> $%.2f ", total);
 
+
+
     }
 }
