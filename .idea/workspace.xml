@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a2c02648-f1a0-4ec6-ba31-f85d0a90ac39" name="Changes" comment="" />
+    <list default="true" id="a2c02648-f1a0-4ec6-ba31-f85d0a90ac39" name="Changes" comment="Finished cal 1,2, and 3" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -29,9 +29,12 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Application.Calculator3.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
@@ -59,11 +62,40 @@
       <option name="presentableId" value="Default" />
       <updated>1755139834287</updated>
       <workItem from="1759156847045" duration="182000" />
-      <workItem from="1759157043393" duration="689000" />
+      <workItem from="1759157043393" duration="1033000" />
     </task>
+    <task id="LOCAL-00001" summary="Finished cal 1,2, and 3">
+      <option name="closed" value="true" />
+      <created>1759158016542</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1759158016542</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Finished cal 1,2, and 3">
+      <option name="closed" value="true" />
+      <created>1759158026340</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1759158026340</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Finished cal 1,2, and 3">
+      <option name="closed" value="true" />
+      <created>1759158116805</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1759158116805</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Finished cal 1,2, and 3" />
+    <option name="LAST_COMMIT_MESSAGE" value="Finished cal 1,2, and 3" />
   </component>
 </project>
