@@ -145,9 +145,5 @@ public class Calculator2 {
         System.out.printf("Ending balance after %d year(s) --> $%.2f\n", time, fv);
         System.out.printf("Interest Earned --> $%.2f", interestEarned);
 
-
-
-
-
     }
 }

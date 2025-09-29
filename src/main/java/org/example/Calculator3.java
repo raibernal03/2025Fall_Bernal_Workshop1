@@ -26,7 +26,5 @@ public class Calculator3 {
         System.out.printf("Interest earned: %.2f%%\n", interestRate * 100);
         System.out.printf("Due today : $%.2f\n", pv);
 
-
-
     }
 }

@@ -129,8 +129,6 @@ public class Calculator1 {
                 return;
         }*/
 
-
-
         //M = P × (i * (1 + i )^n / ( (1 + i)^n ) - 1)
         // i = interest /12
         double i = interest / 12;
